@@ -219,7 +219,7 @@ Fill in your `.env` file — see the [Environment Variables](#environment-variab
 python verify_setup.py
 ```
 
-This checks all dependencies, downloads the BGE model on first run (~5 min, one-time), verifies your Pinecone connection, and confirms Groq is responding. Run it iteratively until all checks pass.
+This checks all dependencies, downloads the BGE model on first run (~5 min, one-time), verifies your Pinecone connection and confirms Groq is responding. Run it iteratively until all checks pass.
 
 ### 4. Run the pipeline (first time only)
 
